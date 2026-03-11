@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\klg\\source\\repos\\Patterns2\\kakoytopattern1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B835E6-E101-4913-BF8B-42951550E224}|kakoytopattern1.vcxproj|C:\\Users\\klg\\source\\repos\\Patterns2\\kakoytopattern1\\kakoytopattern1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B9B835E6-E101-4913-BF8B-42951550E224}|kakoytopattern1.vcxproj|solutionrelative:kakoytopattern1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "kakoytopattern1.cpp",
+              "DocumentMoniker": "C:\\Users\\klg\\source\\repos\\Patterns2\\kakoytopattern1\\kakoytopattern1.cpp",
+              "RelativeDocumentMoniker": "kakoytopattern1.cpp",
+              "ToolTip": "C:\\Users\\klg\\source\\repos\\Patterns2\\kakoytopattern1\\kakoytopattern1.cpp",
+              "RelativeToolTip": "kakoytopattern1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T13:56:15.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
